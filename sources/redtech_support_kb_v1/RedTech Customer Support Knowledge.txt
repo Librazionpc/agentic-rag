@@ -1,0 +1,482 @@
+RedTech Customer Support Knowledge Base
+Version: 1.0
+Purpose: Retrieval Augmented Generation (RAG) Knowledge Source
+Platform: RedTech Financial Services
+1. Company Overview
+
+RedTech is a digital financial services platform that enables users to perform secure and fast financial transactions including:
+
+Airtime purchases
+
+Bill payments
+
+Money transfers
+
+Account services
+
+Customer onboarding and verification (KYC)
+
+The platform is designed to provide fast, secure, and reliable financial services to customers.
+
+2. Services Provided by RedTech
+2.1 Airtime Purchase
+
+Customers can purchase airtime for supported mobile networks directly from the platform.
+
+Supported Networks
+
+MTN
+
+Airtel
+
+Glo
+
+9mobile
+
+Requirements
+
+Registered RedTech account
+
+Sufficient wallet balance
+
+Valid phone number
+
+Process
+
+Customer selects Airtime Purchase
+
+Customer enters:
+
+phone number
+
+network provider
+
+airtime amount
+
+System validates wallet balance
+
+Transaction is processed
+
+Airtime is delivered instantly
+
+Transaction Status
+
+SUCCESS → Airtime delivered
+
+PENDING → Transaction processing
+
+FAILED → Airtime not delivered
+
+FAQ
+
+Q: My airtime purchase failed but money was deducted
+
+A: The system will automatically refund failed airtime transactions within 5–15 minutes.
+If the refund does not occur after 30 minutes, contact support.
+
+Q: I sent airtime to the wrong number
+
+A: Airtime purchases cannot be reversed once delivered.
+
+Q: What is the minimum airtime purchase amount?
+
+A: Minimum purchase is ₦50.
+
+2.2 Bill Payments
+
+Customers can pay various utility and service bills.
+
+Supported Bills
+
+Electricity
+
+Cable TV
+
+Internet services
+
+Education payments
+
+Government payments
+
+Process
+
+Customer selects Bill Payment
+
+Customer chooses bill category
+
+Customer enters required details
+
+System validates bill information
+
+Payment is processed
+
+Transaction Status
+
+SUCCESS
+
+PENDING
+
+FAILED
+
+FAQ
+
+Q: My bill payment is pending
+
+A: Some providers take up to 10 minutes to confirm payments.
+
+Q: What happens if my bill payment fails?
+
+A: Failed bill payments are automatically refunded.
+
+2.3 Money Transfers
+
+Users can send money to:
+
+Other RedTech users
+
+Bank accounts
+
+External wallets
+
+Transfer Types
+Internal Transfer
+
+Transfer between RedTech users.
+
+Features:
+
+Instant
+
+No transaction fee
+
+Bank Transfer
+
+Transfer funds to a bank account.
+
+Required details:
+
+Account number
+
+Bank name
+
+Amount
+
+Processing time:
+
+Usually instant
+
+Sometimes 1–5 minutes
+
+FAQ
+
+Q: My transfer is pending
+
+A: Bank networks may delay transactions temporarily.
+
+Q: I sent money to the wrong account
+
+A: Contact support immediately.
+Recovery depends on the receiving bank.
+
+2.4 Account Services
+
+Customers can manage their accounts.
+
+Available Services
+
+Wallet balance check
+
+Transaction history
+
+Profile updates
+
+Password reset
+
+Security settings
+
+Wallet Balance
+
+Customers can view wallet balance in the Account Dashboard.
+
+Transaction History
+
+Customers can view:
+
+Airtime purchases
+
+Bill payments
+
+Transfers
+
+Deposits
+
+Each transaction contains:
+
+Transaction ID
+
+Amount
+
+Status
+
+Date
+
+Description
+
+2.5 Customer Onboarding (KYC)
+
+KYC (Know Your Customer) verification ensures platform security.
+
+KYC Levels
+Level 1
+
+Requirements:
+
+Phone number
+
+Email verification
+
+Limits:
+
+Limited transaction amount
+
+Level 2
+
+Requirements:
+
+Government ID
+
+Personal details
+
+Limits:
+
+Higher transaction limits
+
+Level 3
+
+Requirements:
+
+Full identity verification
+
+Address verification
+
+Limits:
+
+Highest transaction limits
+
+FAQ
+
+Q: Why do I need KYC verification?
+
+A: KYC helps prevent fraud and comply with financial regulations.
+
+Q: How long does KYC verification take?
+
+A: Usually 5–30 minutes, but may take longer during peak periods.
+
+3. Transaction Status Guide
+
+Every transaction has a status.
+
+SUCCESS
+
+Transaction completed successfully.
+
+PENDING
+
+Transaction is processing.
+
+Reasons:
+
+Provider delay
+
+Network issue
+
+System verification
+
+FAILED
+
+Transaction was unsuccessful.
+
+Possible reasons:
+
+Insufficient balance
+
+Provider outage
+
+Invalid details
+
+REFUNDED
+
+Transaction failed and funds were returned to wallet.
+
+4. Common Customer Issues
+Issue: Transaction Pending
+
+Steps:
+
+Wait 5–10 minutes
+
+Check transaction history
+
+If still pending after 30 minutes, contact support
+
+Issue: Money Deducted but Service Not Delivered
+
+Steps:
+
+Check transaction status
+
+If FAILED → refund will occur automatically
+
+If PENDING → wait for provider confirmation
+
+Issue: Cannot Login
+
+Steps:
+
+Reset password
+
+Check email verification
+
+Contact support if issue persists
+
+5. Security Policies
+
+RedTech prioritizes customer security.
+
+Security measures include:
+
+Encryption
+
+Secure authentication
+
+Fraud detection systems
+
+KYC verification
+
+Customer Security Tips
+
+Never share OTP
+
+Never share password
+
+Use strong passwords
+
+Report suspicious activity immediately
+
+6. Refund Policy
+
+Refunds occur automatically for failed transactions.
+
+Refund Time
+Service	Refund Time
+Airtime	5–15 minutes
+Bills	5–30 minutes
+Transfers	Depends on bank
+7. Escalation Policy
+
+The AI support agent must escalate cases when:
+
+Transaction pending > 30 minutes
+
+Large financial disputes
+
+Suspicious account activity
+
+KYC verification failure
+
+Customer requests human support
+
+8. Agent Response Guidelines
+
+The AI support agent must:
+
+Be polite
+
+Provide clear instructions
+
+Avoid technical jargon
+
+Confirm user issue before answering
+
+Escalate when required
+
+Example response tone:
+
+"Thank you for contacting RedTech support. Let me help you with that."
+
+9. Required Data for Support Investigation
+
+When investigating a transaction issue, collect:
+
+Transaction ID
+
+Amount
+
+Phone number or account
+
+Date and time
+
+Service type
+
+10. Example Transaction Record
+Transaction ID: TXN123456
+Service: Airtime Purchase
+Amount: ₦1000
+Phone Number: 08012345678
+Status: SUCCESS
+Date: 2026-02-12
+11. System Definitions
+
+Wallet
+A digital account where user funds are stored.
+
+Transaction ID
+A unique identifier for every transaction.
+
+Provider
+External service delivering airtime or bill payment.
+
+12. AI Agent Decision Flow
+
+When a user contacts support:
+
+Identify service type
+
+Ask for transaction ID if relevant
+
+Check transaction status
+
+Provide explanation
+
+Offer solution
+
+Escalate if necessary
+
+13. Supported Channels
+
+Customers can contact support through:
+
+In-app chat
+
+Email
+
+Customer support hotline
+
+AI assistant
+
+14. Platform Limitations
+
+Some delays may occur due to:
+
+Bank network issues
+
+Provider downtime
+
+Internet connectivity problems
+
+15. Service Availability
+
+RedTech services operate 24/7.
+
+However some providers may have maintenance periods.

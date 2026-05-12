@@ -1,0 +1,266 @@
+version: 1
+
+# Source registry: stable IDs used by `agentic-skills`.
+#
+# Each source id should map to one or more documents (files/urls) and ingestion settings.
+sources:
+  redtech_support_kb_v1:
+    description: "RedTech customer support knowledge base"
+    type: file
+    paths:
+      - sources/redtech_support_kb_v1/RedTech Customer Support Knowledge.txt
+    ingestion_profile: default_text
+    visibility: public
+
+  redtech_sla_v1:
+    description: "RedTech SLA knowledge base"
+    type: file
+    paths:
+      - sources/redtech_sla_v1/RedTech Service Level Agreement (SL.txt
+    ingestion_profile: default_text
+    visibility: public
+
+  refunds_policy:
+    description: "Refund eligibility/timelines policy"
+    type: placeholder
+    paths: []
+    ingestion_profile: default_text
+    visibility: internal
+
+  dispute_resolution:
+    description: "Chargeback/dispute SOP"
+    type: placeholder
+    paths: []
+    ingestion_profile: default_text
+    visibility: internal
+
+  card_billing:
+    description: "Card/POS billing and reversal guidance"
+    type: placeholder
+    paths: []
+    ingestion_profile: default_text
+    visibility: internal
+
+  cbn_regulations:
+    description: "CBN regulatory guidance snapshots (curated)"
+    type: placeholder
+    paths: []
+    ingestion_profile: default_text
+    visibility: internal
+
+  nigeria_fintech_policy:
+    description: "Nigeria fintech compliance/internal policy pack"
+    type: placeholder
+    paths: []
+    ingestion_profile: default_text
+    visibility: internal
+
+  aml_guidelines:
+    description: "AML guidelines and playbooks"
+    type: placeholder
+    paths: []
+    ingestion_profile: default_text
+    visibility: internal
+
+  compliance_sop:
+    description: "Compliance SOPs"
+    type: placeholder
+    paths: []
+    ingestion_profile: default_text
+    visibility: internal
+
+  regulatory_playbooks:
+    description: "Regulatory playbooks"
+    type: placeholder
+    paths: []
+    ingestion_profile: default_text
+    visibility: internal
+
+  help_center:
+    description: "Public help center articles"
+    type: placeholder
+    paths: []
+    ingestion_profile: default_text
+    visibility: public
+
+  sops_public:
+    description: "Customer-safe SOP excerpts"
+    type: placeholder
+    paths: []
+    ingestion_profile: default_text
+    visibility: public
+
+  faq_canonical:
+    description: "Canonical FAQ set"
+    type: placeholder
+    paths: []
+    ingestion_profile: default_text
+    visibility: public
+
+  fintech_policies:
+    description: "General fintech policies"
+    type: placeholder
+    paths: []
+    ingestion_profile: default_text
+    visibility: internal
+
+  bank_error_codes:
+    description: "Bank error codes reference"
+    type: placeholder
+    paths: []
+    ingestion_profile: default_text
+    visibility: internal
+
+  transfer_statuses:
+    description: "Transfer status meanings and interpretations"
+    type: placeholder
+    paths: []
+    ingestion_profile: default_text
+    visibility: public
+
+  settlement_windows:
+    description: "Settlement windows and caveats"
+    type: placeholder
+    paths: []
+    ingestion_profile: default_text
+    visibility: public
+
+  kyc_requirements:
+    description: "KYC requirements and document guidelines"
+    type: placeholder
+    paths: []
+    ingestion_profile: default_text
+    visibility: internal
+
+  onboarding_requirements:
+    description: "Onboarding requirements and steps"
+    type: placeholder
+    paths: []
+    ingestion_profile: default_text
+    visibility: public
+
+  account_activation:
+    description: "Account activation requirements and guidance"
+    type: placeholder
+    paths: []
+    ingestion_profile: default_text
+    visibility: public
+
+  signup_troubleshooting:
+    description: "Signup and activation troubleshooting guide"
+    type: placeholder
+    paths: []
+    ingestion_profile: default_text
+    visibility: public
+
+  document_guidelines:
+    description: "Document quality guidelines"
+    type: placeholder
+    paths: []
+    ingestion_profile: default_text
+    visibility: internal
+
+  verification_failures:
+    description: "Common verification failure reasons and fixes"
+    type: placeholder
+    paths: []
+    ingestion_profile: default_text
+    visibility: internal
+
+  scam_playbooks:
+    description: "Scam/social engineering playbooks (internal)"
+    type: placeholder
+    paths: []
+    ingestion_profile: default_text
+    visibility: internal
+
+  fraud_triage:
+    description: "Fraud triage playbook"
+    type: placeholder
+    paths: []
+    ingestion_profile: default_text
+    visibility: internal
+
+  escalation_playbook:
+    description: "Escalation triggers and handoff SOP"
+    type: placeholder
+    paths: []
+    ingestion_profile: default_text
+    visibility: internal
+
+  legal_threat_process:
+    description: "Legal threat handling process"
+    type: placeholder
+    paths: []
+    ingestion_profile: default_text
+    visibility: internal
+
+  outage_comms_guidelines:
+    description: "Outage/incident customer comms guidelines"
+    type: placeholder
+    paths: []
+    ingestion_profile: default_text
+    visibility: internal
+
+  issue_taxonomy:
+    description: "Issue taxonomy for classification"
+    type: placeholder
+    paths: []
+    ingestion_profile: default_text
+    visibility: internal
+
+  ticketing_sop:
+    description: "Ticketing SOP"
+    type: placeholder
+    paths: []
+    ingestion_profile: default_text
+    visibility: internal
+
+  sla_policies:
+    description: "SLA policies and rules"
+    type: placeholder
+    paths: []
+    ingestion_profile: default_text
+    visibility: internal
+
+  followup_templates:
+    description: "Follow-up template pack"
+    type: placeholder
+    paths: []
+    ingestion_profile: default_text
+    visibility: internal
+
+  repayment_templates:
+    description: "Collections repayment template pack"
+    type: placeholder
+    paths: []
+    ingestion_profile: default_text
+    visibility: internal
+
+  hardship_process:
+    description: "Hardship handling policy"
+    type: placeholder
+    paths: []
+    ingestion_profile: default_text
+    visibility: internal
+
+  collections_policy:
+    description: "Collections policy (contact limits, progression, restrictions)"
+    type: placeholder
+    paths: []
+    ingestion_profile: default_text
+    visibility: internal
+
+  crm_taxonomy:
+    description: "CRM taxonomy (tags/segments)"
+    type: placeholder
+    paths: []
+    ingestion_profile: default_text
+    visibility: internal
+
+  crm_note_templates:
+    description: "CRM note templates"
+    type: placeholder
+    paths: []
+    ingestion_profile: default_text
+    visibility: internal

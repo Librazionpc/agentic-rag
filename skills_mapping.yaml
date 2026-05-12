@@ -1,0 +1,57 @@
+version: 1
+
+# Single source of truth for which RAG source IDs each agent can retrieve from.
+# The sync script writes these into `agentic-skills/agents/*/retrieval.yaml`.
+#
+# NOTE: source IDs must exist in `agentic-rag/registry.yaml`.
+
+agents:
+  transaction:
+    sources: [redtech_support_kb_v1, redtech_sla_v1, transfer_statuses, bank_error_codes, settlement_windows]
+    top_k: 5
+    reranking: true
+  billing:
+    sources: [refunds_policy, dispute_resolution, card_billing, redtech_support_kb_v1, redtech_sla_v1]
+    top_k: 5
+    reranking: true
+  collections:
+    sources: [collections_policy, hardship_process, repayment_templates]
+    top_k: 5
+    reranking: true
+  fraud:
+    sources: [fraud_triage, scam_playbooks]
+    top_k: 5
+    reranking: true
+  kyc:
+    sources: [kyc_requirements, document_guidelines, verification_failures]
+    top_k: 5
+    reranking: true
+  onboarding:
+    sources: [onboarding_requirements, account_activation, signup_troubleshooting]
+    top_k: 5
+    reranking: true
+  ticketing:
+    sources: [issue_taxonomy, sla_policies, ticketing_sop]
+    top_k: 5
+    reranking: true
+  compliance:
+    sources: [regulatory_playbooks, aml_guidelines, compliance_sop, cbn_regulations, nigeria_fintech_policy]
+    top_k: 5
+    reranking: true
+  escalation:
+    sources: [escalation_playbook, legal_threat_process, outage_comms_guidelines]
+    top_k: 5
+    reranking: true
+  followup:
+    sources: [followup_templates, sla_policies]
+    top_k: 5
+    reranking: true
+  faq:
+    sources: [help_center, sops_public, faq_canonical, fintech_policies, redtech_support_kb_v1]
+    top_k: 5
+    reranking: true
+  crm:
+    sources: [crm_taxonomy, crm_note_templates]
+    top_k: 5
+    reranking: true
+

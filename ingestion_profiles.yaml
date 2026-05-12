@@ -1,0 +1,12 @@
+version: 1
+profiles:
+  default_text:
+    chunking:
+      strategy: "by_paragraph"
+      max_chars: 1800
+      overlap_chars: 200
+    embeddings:
+      provider: "sentence_transformers"
+      model: "sentence-transformers/all-MiniLM-L6-v2"
+    index:
+      store: "TBD_vector_store"

@@ -1,0 +1,435 @@
+RedTech Service Level Agreement (SLA) Knowledge Base
+
+Version: 1.0
+Purpose: AI Customer Support RAG Knowledge Document
+Platform: RedTech Financial Services
+
+1. Overview
+
+This document defines the expected service performance, processing times, refund timelines, and operational conditions for services provided by RedTech.
+
+The Service Level Agreement (SLA) helps customer support agents and automated AI systems determine:
+
+expected processing times
+
+acceptable delays
+
+when to escalate issues
+
+refund timelines
+
+Services covered include:
+
+Airtime purchases
+
+Data purchases
+
+Electricity payments
+
+Cable TV payments
+
+Bank transfers
+
+Wallet withdrawals
+
+2. Airtime Purchase SLA
+
+RedTech supports airtime purchases for the following Nigerian telecom providers:
+
+MTN
+
+Airtel
+
+Glo
+
+9mobile
+
+2.1 MTN Airtime SLA
+
+Service: Airtime Purchase
+Network: MTN
+
+Expected delivery time:
+
+Instant to 10 seconds
+
+Maximum processing window:
+
+2 minutes
+
+Refund window if failed:
+
+5 – 15 minutes
+
+Escalation threshold:
+
+If transaction is pending after 5 minutes
+
+Common failure reasons:
+
+Network provider timeout
+
+Incorrect phone number
+
+Provider system outage
+
+Agent instruction:
+
+If status is PENDING under 5 minutes, advise customer to wait.
+
+If over 5 minutes, escalate to provider.
+
+2.2 Airtel Airtime SLA
+
+Service: Airtime Purchase
+Network: Airtel
+
+Expected delivery time:
+
+Instant to 10 seconds
+
+Maximum processing window:
+
+2 minutes
+
+Refund window:
+
+5 – 15 minutes
+
+Escalation threshold:
+
+Pending over 5 minutes
+
+Possible issues:
+
+Airtel gateway delays
+
+Temporary provider outage
+
+2.3 Glo Airtime SLA
+
+Service: Airtime Purchase
+Network: Glo
+
+Expected delivery time:
+
+Instant to 15 seconds
+
+Maximum processing window:
+
+3 minutes
+
+Refund window:
+
+10 – 20 minutes
+
+Escalation threshold:
+
+Pending over 7 minutes
+
+Notes:
+
+Glo occasionally experiences delayed confirmation from provider servers.
+
+2.4 9mobile Airtime SLA
+
+Service: Airtime Purchase
+Network: 9mobile
+
+Expected delivery time:
+
+Instant to 20 seconds
+
+Maximum processing window:
+
+3 minutes
+
+Refund window:
+
+10 – 20 minutes
+
+Escalation threshold:
+
+Pending over 7 minutes
+
+Notes:
+
+9mobile transactions may experience intermittent gateway delays.
+
+3. Data Bundle SLA
+
+Supported networks:
+
+MTN
+
+Airtel
+
+Glo
+
+9mobile
+
+Expected delivery:
+
+Instant to 30 seconds
+
+Maximum processing window:
+
+3 minutes
+
+Refund timeline:
+
+10 – 20 minutes
+
+Escalation rule:
+
+If pending longer than 5 minutes
+
+4. Electricity Bill Payment SLA
+
+Supported providers may include:
+
+Ikeja Electric
+
+Eko Electric
+
+Abuja Electric
+
+Ibadan Electric
+
+Kaduna Electric
+
+Port Harcourt Electric
+
+Expected token delivery:
+
+30 seconds – 2 minutes
+
+Maximum processing window:
+
+5 minutes
+
+Refund window if failed:
+
+10 – 30 minutes
+
+Escalation threshold:
+
+Pending over 10 minutes
+
+Special cases:
+
+Sometimes electricity providers generate tokens asynchronously, meaning delivery may take longer.
+
+Agent instruction:
+
+If payment is successful but token not received:
+
+Ask customer to check SMS
+
+Ask customer to check email
+
+Retrieve token from transaction details
+
+5. Cable TV Payment SLA
+
+Supported services:
+
+DSTV
+
+GOTV
+
+Startimes
+
+Expected confirmation time:
+
+30 seconds – 2 minutes
+
+Maximum processing window:
+
+5 minutes
+
+Refund timeline:
+
+10 – 30 minutes
+
+Escalation threshold:
+
+Pending over 10 minutes
+
+6. Bank Transfer SLA
+
+Transfers include:
+
+Wallet → Bank
+
+Wallet → Wallet
+
+Bank → Wallet
+
+6.1 RedTech Wallet Transfer
+
+Transfer type:
+
+Internal RedTech transfer
+
+Expected delivery:
+
+Instant
+
+Maximum processing window:
+
+10 seconds
+
+Refund timeline:
+
+Immediate if failed
+
+Escalation threshold:
+
+Pending over 30 seconds
+
+6.2 Bank Transfer
+
+Transfer type:
+
+Wallet → Nigerian bank account
+
+Expected delivery:
+
+Instant to 1 minute
+
+Maximum processing window:
+
+5 minutes
+
+Refund window:
+
+30 minutes – 24 hours depending on bank
+
+Escalation threshold:
+
+Pending over 10 minutes
+
+Possible delay causes:
+
+Bank network congestion
+
+NIBSS network delay
+
+Destination bank downtime
+
+7. Wallet Withdrawal SLA
+
+Withdrawal type:
+
+RedTech wallet → bank account
+
+Expected processing time:
+
+Instant to 2 minutes
+
+Maximum processing window:
+
+10 minutes
+
+Refund window if failed:
+
+30 minutes – 24 hours
+
+Escalation threshold:
+
+Pending over 15 minutes
+
+Possible delays:
+
+Bank network failure
+
+Settlement delays
+
+8. Deposit SLA
+
+Deposit type:
+
+Bank → RedTech wallet
+
+Expected confirmation:
+
+Instant to 2 minutes
+
+Maximum processing window:
+
+5 minutes
+
+Escalation threshold:
+
+Not received after 10 minutes
+
+Agent instructions:
+
+Confirm payment reference
+
+Confirm bank name
+
+Confirm transaction time
+
+9. Refund SLA
+
+Refund timelines depend on service type.
+
+Service	Refund Time
+Airtime	5 – 15 minutes
+Data	10 – 20 minutes
+Electricity	10 – 30 minutes
+Cable TV	10 – 30 minutes
+Bank Transfer	Up to 24 hours
+10. Escalation Rules
+
+AI support agents must escalate if:
+
+Transaction pending longer than SLA window.
+
+Examples:
+
+Airtime pending > 5 minutes
+Electricity pending > 10 minutes
+Bank transfer pending > 10 minutes
+
+Escalation includes:
+
+Flagging transaction for manual review
+
+Notifying technical support
+
+Logging support ticket
+
+11. Customer Communication Guidelines
+
+When responding to customers, agents should:
+
+Remain polite and professional.
+
+Example response:
+
+"Your transaction is currently processing. Most transactions complete within a few minutes. If it exceeds the expected processing time, we will escalate the issue immediately."
+
+12. SLA Monitoring
+
+RedTech monitors service health continuously.
+
+Alerts trigger when:
+
+provider downtime occurs
+
+transaction failure rates increase
+
+latency exceeds thresholds
+
+13. Provider Downtime Handling
+
+If a telecom or provider is down:
+
+Agents must inform customers.
+
+Example:
+
+"MTN services are currently experiencing delays. Transactions may take longer than usual. We are actively monitoring the situation."

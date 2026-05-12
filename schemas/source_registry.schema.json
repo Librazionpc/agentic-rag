@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RAGSourceRegistry",
+  "type": "object",
+  "required": ["version", "sources"],
+  "properties": {
+    "version": { "type": "integer" },
+    "sources": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["description", "type", "paths", "ingestion_profile"],
+        "properties": {
+          "description": { "type": "string" },
+          "type": { "type": "string" },
+          "paths": { "type": "array", "items": { "type": "string" } },
+          "ingestion_profile": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}
+

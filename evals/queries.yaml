@@ -1,0 +1,9 @@
+version: 1
+tests:
+  - id: refund_timeline
+    query: "How long does a refund take?"
+    expect_source_ids_any: [redtech_support_kb_v1, redtech_sla_v1, refunds_policy]
+  - id: transfer_pending
+    query: "My transfer is pending, what should I do?"
+    expect_source_ids_any: [redtech_support_kb_v1, redtech_sla_v1, transfer_statuses]
+
